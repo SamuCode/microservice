@@ -4,7 +4,7 @@ app = Flask(__name__)
 
 users = [
     {"id" : 1, "name" : "Samuel", "email": "samidete@example.com"},
-    {"id" : 2, "name" : "Vital", "email": "vital@example.com"}
+    {"id" : 2, "name" : "Florentin", "email": "floretin@example.com"}
 ]
 
 

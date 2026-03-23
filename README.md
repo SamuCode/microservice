@@ -24,18 +24,29 @@ L’application est divisée en trois microservices indépendants : un service d
 - Flask
 - API REST
 
-## Lancement
-Ouvrir trois terminaux pour chaque services puis lancer :
+## Installation 
 
 ```bash
+pip install -r requirements.txt
+```
+
+## Lancement
+Ouvrir trois terminaux, un pour chaque services puis lancer :
+
+* user-service
+```bash
 cd user-service
-pip install -r requirements.txt
 python app.py
+```
 
+* product-service
+```bash
 cd product-service
-pip install -r requirements.txt
 python app.py
+```
 
+*order-service
+```bash
 cd order-service
-pip install -r requirements.txt
 python app.py
+```
